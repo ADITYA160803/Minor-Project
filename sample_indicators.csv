@@ -1,0 +1,11 @@
+indicator,type,source,notes
+8.8.8.8,ip,network_logs,Google Public DNS
+1.1.1.1,ip,network_logs,Cloudflare DNS
+185.220.101.1,ip,pcap_analysis,Potential Tor exit node
+malware-c2.example.net,domain,dns_logs,Suspicious domain
+phishing-site.com,domain,email_analysis,Reported phishing
+192.0.2.100,ip,firewall_logs,Test network address
+legitimate-site.org,domain,web_proxy,Known good domain
+203.0.113.50,ip,ids_alert,Scanning activity detected
+badactor.xyz,domain,threat_feed,Known malicious
+198.51.100.25,ip,network_traffic,Unusual connection pattern
